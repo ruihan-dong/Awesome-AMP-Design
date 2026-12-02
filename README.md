@@ -1,7 +1,7 @@
 # Awesome-AMP-Design
 A list of articles and available codes of designing antimicrobial peptides (with comments).
 
-🤡 **Last Update** 26-11-25
+🥸 **Last Update** 26-12-02
 
 ❗**NOTE**: All comments below are personal opinions. Issues and discussions are welcome via github or emailing me at dongruihan_at_stu.pku.edu.cn
 
@@ -34,6 +34,9 @@ A list of articles and available codes of designing antimicrobial peptides (with
   - 🎈 Our latest work AMPainterV2. Directly designing membrane-lytic AMPs using GAIL.
   - MoE assists in integrating insertions and deletions for evolving AMPs from random sequences.
   - Miniaturize AMPs with the deletion-only model.
+
+- *Effects of sequence splitting and negative-set selection on antimicrobial peptide prediction (**bioRxiv 2026** | [code](https://github.com/xiaoniao007-debug/amp-bench-audit))*
+  - Benchmarking works have become easier in this era.
 
 - *Designing antimicrobials with programmable mechanism and safety (**bioRxiv 2026** | [code](https://github.com/szczurek-lab/OmegAMP))*
   - Controllable generation, but still relying on physicochemical properties.
@@ -111,6 +114,12 @@ A list of articles and available codes of designing antimicrobial peptides (with
 
 *in silico* mining/generation + *in vitro/in vivo* validations
 
+- *Population-scale identification of gut commensals that antagonize antibiotic-resistant pathogens (**Cell Host Microbe 2026**)*
+  - AMP as a case from *F. prausnitzii*. Some MICs were lower than 1 uM.
+
+- *miProbe: microbial peptide repository of biological embeddings (**Nat Commun 2026** | [server](https://www.biosino.org/iMAC/miProbe/))*
+  - AMP as a case for microbial peptide search.
+    
 - *Surrogate-guided self-play Monte Carlo tree search for antimicrobial peptide sequence optimization and in vitro antibacterial assessment (**Brief Bioinformatics 2026** | [code](https://github.com/ncubiomedlab/SGSP-MCTS))*
   - Using protein-peptide docking to validate AMP should be excluded in all AMP studies.
 
@@ -239,6 +248,8 @@ A list of articles and available codes of designing antimicrobial peptides (with
 
 ## Generators
 
+- *A Novel Uncertainty-Aware GFlowNet via Hybrid Training Strategy for de novo Antimicrobial Peptides Design (**ICONIP 2026**)*
+  
 - *MultiPepGen: A conditional generative framework for the de novo design of function-specific antimicrobial peptides (**J Comp Biol Chem 2026** | [code](https://github.com/Anorpe/MultiPepGen))*
 
 - *Controllable generation of predicted non‑hemolytic antimicrobial peptides by multi‑guided latent diffusion (**J Cheminformatics 2026** | [code](https://github.com/a646572837/NHAMP))*
