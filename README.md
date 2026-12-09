@@ -1,7 +1,7 @@
 # Awesome-AMP-Design
 A list of articles and available codes of designing antimicrobial peptides (with comments).
 
-🥸 **Last Update** 26-12-02
+🛌 **Last Update** 26-12-09
 
 ❗**NOTE**: All comments below are personal opinions. Issues and discussions are welcome via github or emailing me at dongruihan_at_stu.pku.edu.cn
 
@@ -53,8 +53,6 @@ A list of articles and available codes of designing antimicrobial peptides (with
 
 - *AIGCRS-AMP30: AI Framework for Antimicrobial Peptide Generation, Classification, Regression, and Selection (**Research Square 2026** | [code](https://github.com/jieluyan/AIGCRS-AMP30))*
 
-- *Computational evolutionary approach to generate antimicrobial peptides (**bioRxiv 2026**)*
-  - Manual substitution for pardaxin. ESMC embedding and PCA are just for analysis.
 - *AMPBench-MT: A Homology-Controlled Benchmark for Antimicrobial Peptide Potency, Spectrum, and Safety Prediction (**arXiv 2026** | [code](https://huggingface.co/datasets/ZihengZhou06/AMPBench-MT))*
   
 - *AllTheBacteria: a community resource empowers biology and discovers novel peptide antibiotics (**bioRxiv 2026**)*
@@ -114,6 +112,10 @@ A list of articles and available codes of designing antimicrobial peptides (with
 
 *in silico* mining/generation + *in vitro/in vivo* validations
 
+- *Machine Learning-Driven Rational Design of Pardaxin Variants With Selective Antibacterial Activity (**ChemMedChem 2026**)*
+  - The title has been changed to be more concentrated.
+  - ESMC embedding and PCA are just for analysis.
+    
 - *Population-scale identification of gut commensals that antagonize antibiotic-resistant pathogens (**Cell Host Microbe 2026**)*
   - AMP as a case from *F. prausnitzii*. Some MICs were lower than 1 uM.
 
@@ -225,6 +227,7 @@ A list of articles and available codes of designing antimicrobial peptides (with
 
 ## Review
 
+- *Next-generation antimicrobial peptides against drug-resistant bacteria: Molecular mechanisms, AI-assisted design and biomaterials-enabled translation (**Microbiol Res 2026**)*
 - *Engineering antimicrobial peptides through the design–build–test–learn framework (**FEMS Microbiology Reviews 2026**)*
 - *From code to cure: Harnessing AI for antibiotic discovery and design (**Sci. Transl. Med. 2026**)*
 - *Computational Peptide Design: Emerging Concepts in Antibiotics, Immunity, and Evolution (**Annu Rev Microbiol 2026**)*
