@@ -1,7 +1,7 @@
 # Awesome-AMP-Design
 A list of articles and available codes of designing antimicrobial peptides (with comments).
 
-🛌 **Last Update** 26-12-09
+🧊 **Last Update** 26-12-11
 
 ❗**NOTE**: All comments below are personal opinions. Issues and discussions are welcome via github or emailing me at dongruihan_at_stu.pku.edu.cn
 
@@ -29,6 +29,13 @@ A list of articles and available codes of designing antimicrobial peptides (with
 
 
 ## Preprints
+
+- *Protein language model classification of microbial and viral small proteins uncovers phage antimicrobial peptides and entericidins (**bioRxiv 2026** | [code](https://github.com/bfremin-igi/PhageMiniProt))*
+  - I've been always thinking about the viral proteome (especially phage) would be next resource of mining AMPs. Now here it comes.
+  - Not much experimental validation on mined AMPs.
+
+- *Mining antimicrobial peptides across Earth’s isolated microbiomes via an integrated computational-experimental framework (**bioRxiv 2026** | [code](https://github.com/HUST-NingKang-Lab/SPEAR))*
+  - Proposed *MicroGrad* for automated MIC readouts in 4h.
 
 - *Evolutionary Design of Membrane-Lytic Antimicrobial Peptides with Mixture of Experts (**bioRxiv 2026** | [code](https://github.com/ComputBiophys/AMPainterV2))*
   - 🎈 Our latest work AMPainterV2. Directly designing membrane-lytic AMPs using GAIL.
@@ -111,6 +118,9 @@ A list of articles and available codes of designing antimicrobial peptides (with
 ## Comprehensive works (with comments)
 
 *in silico* mining/generation + *in vitro/in vivo* validations
+
+- *Deep ensemble-driven mining of human antimicrobial encrypted peptides for antiinfective therapy (**Commun Biol 2026** | [code](https://zenodo.org/doi/10.5281/zenodo.24000479))*
+  - A big ensemble network. ❓ Best MIC 62.5 or 125 μg/mL.
 
 - *Machine Learning-Driven Rational Design of Pardaxin Variants With Selective Antibacterial Activity (**ChemMedChem 2026**)*
   - The title has been changed to be more concentrated.
